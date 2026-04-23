@@ -28,6 +28,7 @@ RESTful web service implemented using JAX-RS (Jersey 2.32) and Java 8 within the
 - Logging is performed by one single JAX-RS filter for both requests and responses.
 - Sample data (2 rooms, 2 sensors) is pre-loaded on startup.
 
+```
 SmartCampus-NetBeans-JAXRS/
 ├── pom.xml
 └── src/main/java/com/coursework/smartcampus/
@@ -52,7 +53,7 @@ SmartCampus-NetBeans-JAXRS/
     │   └── GenericFailureMapper.java                  → 500 Internal Server Error
     └── filter/
         └── ApiTrafficFilter.java             # Logs all requests and responses
-
+```
 ## Prerequisites
 | Tool                                          |  Minimum Version| 
 |-----------------------------------------------|-----------------|
@@ -63,7 +64,7 @@ SmartCampus-NetBeans-JAXRS/
 ## How to Build and Run
 
 Step 1 — Clone the repository
-git clone https://github.com/<your-username>/SmartCampus-NetBeans-JAXRS.git
+git clone https:[//github.com/<your-username>/SmartCampus-NetBeans-JAXRS.git](https://github.com/harishprashanna/Smart-Campus-API.git)
 cd SmartCampus-NetBeans-JAXRS
 
 Step 2 — Build the WAR file
